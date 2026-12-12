@@ -1,0 +1,5 @@
+streamlit>=1.41
+openai
+anthropic
+google-genai
+python-dotenv
